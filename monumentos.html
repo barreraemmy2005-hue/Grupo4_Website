@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title data-i18n="gallery.title">Galería · Patrimonio de Encarnación</title>
+  <meta name="description" data-i18n-attr="content:gallery.desc" content="Galería del patrimonio histórico de Encarnación: Monumento al Corazón de San Roque, Plaza de Armas, Kurupa'y y Monolito de la Unión y Hermandad.">
+  <link href="assets/img/logo paraguay.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="gallery-page">
+
+  <!-- Enlace de salto para usuarios de teclado -->
+  <a href="#main-content" class="skip-nav" data-i18n="nav.skip">Saltar al contenido principal</a>
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <svg class="logo-mark" viewBox="0 0 40 46" role="img" data-i18n-attr="aria-label:nav.logoAria" aria-label="Monumento de Encarnación" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M20 3.5 23.6 11 16.4 11Z"/><path d="M16.4 11 23.6 11 25.6 33.5 14.4 33.5Z"/><rect x="12" y="33.5" width="16" height="3.4"/><rect x="9" y="36.9" width="22" height="3.8"/></g><g fill="#000" opacity=".15"><path d="M20 3.5 23.6 11 25.6 33.5 20 33.5Z"/><rect x="20" y="33.5" width="8" height="3.4"/><rect x="20" y="36.9" width="11" height="3.8"/></g><g fill="#000" opacity=".22"><rect x="17.2" y="24" width="5.6" height="1.5"/><rect x="17.6" y="27.2" width="4.8" height="1.5"/></g></svg>
+        <span class="sitename" data-i18n="brand.name">Patrimonio de Encarnación</span>
+      </a>
+
+      <!-- Selector de idioma · dropdown ES / EN (i18n) -->
+      <div class="lang-select" data-lang-select>
+        <button type="button" class="lang-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Cambiar idioma · Change language">
+          <span class="lang-flag flag-es" data-lang-flag aria-hidden="true"></span>
+          <span class="lang-code" data-lang-code>ES</span>
+          <i class="bi bi-chevron-down lang-caret" aria-hidden="true"></i>
+        </button>
+        <ul class="lang-options" role="menu" aria-label="Idioma · Language">
+          <li role="none">
+            <button type="button" class="lang-option is-active" role="menuitemradio" aria-checked="true" data-lang="es">
+              <span class="lang-flag flag-es" aria-hidden="true"></span>
+              <span class="lang-option-label">Español</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li role="none">
+            <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="en">
+              <span class="lang-flag flag-en" aria-hidden="true"></span>
+              <span class="lang-option-label">English</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li class="dropdown"><a href="historia-monumentos.html" class="active"><span data-i18n="nav.heritage">Patrimonio histórico</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="historia-monumentos.html" data-i18n="nav.history">Historia y monumentos</a></li>
+              <li><a href="la-plaza.html" data-i18n="nav.plaza">La Plaza de Armas</a></li>
+              <li><a href="monumentos.html" data-i18n="nav.gallery">Galería</a></li>
+            </ul>
+          </li>
+          <li><a href="espacios-recreativos.html" data-i18n="nav.recreation">Espacios recreativos</a></li>
+        </ul>
+        <!-- Botón de menú móvil accesible -->
+        <button class="mobile-nav-toggle d-xl-none" data-i18n-attr="aria-label:nav.menu" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="main-content">
+
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1 data-i18n="gallery.h1">Galería del patrimonio histórico</h1>
+              <p class="mb-0" data-i18n="gallery.lead">Monumentos y espacios emblemáticos de Encarnación: desde el Kurupa'y de más de dos siglos hasta el Monolito que simboliza la hermandad entre dos países.</p>
+              <a href="historia-monumentos.html" class="cta-btn mt-3" data-i18n="gallery.cta">Historia en detalle</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+            <li><a href="historia-monumentos.html" data-i18n="nav.heritage">Patrimonio histórico</a></li>
+            <li class="current" data-i18n="nav.gallery">Galería</li>
+          </ol>
+        </div>
+      </nav>
+    </div>
+
+    <!-- ══ GALERÍA ════════════════════════════════════════════════════════ -->
+    <section id="gallery" class="gallery section">
+      <div class="container mb-4" data-aos="fade-up">
+        <div class="sh">
+          <span class="over" data-i18n="gallery.over">Patrimonio histórico de Encarnación</span>
+          <h2 data-i18n="gallery.h2">Monumentos y espacios emblemáticos</h2>
+          <div class="gold-divider left"></div>
+          <p class="sub mt-2" data-i18n="gallery.sub">Los principales hitos del patrimonio histórico de Encarnación. Haga clic en el enlace para leer su historia completa.</p>
+        </div>
+      </div>
+
+      <div class="container-fluid px-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 gx-3 justify-content-center">
+
+          <!-- 1 Plaza de Armas -->
+          <div class="col-lg-4 col-md-6">
+            <div class="gallery-item h-100" style="position:relative;border-radius:6px;overflow:hidden;">
+              <img src="assets/img/plaza-hero2.jpg.webp" data-i18n-attr="alt:gallery.alt1" alt="Plaza de Armas de Encarnación · corazón cívico de la ciudad" loading="lazy" style="height:240px;width:100%;object-fit:cover;object-position:center 68%;display:block;">
+              <div class="gallery-links d-flex align-items-center justify-content-center">
+                <a href="la-plaza.html" class="details-link" data-i18n-attr="title:gallery.link1" title="La Plaza de Armas de Encarnación"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div>
+            <p style="font-size:.82rem;font-family:var(--label-font);color:var(--heading-color);opacity:.72;margin:.5rem 0 0;padding:0 4px;" data-i18n="gallery.cap1">Plaza de Armas de Encarnación · 1975</p>
+          </div>
+
+          <!-- 2 San Roque -->
+          <div class="col-lg-4 col-md-6">
+            <div class="gallery-item h-100" style="position:relative;border-radius:6px;overflow:hidden;">
+              <img src="assets/img/CORAZON DE jesus 3 leones.png" data-i18n-attr="alt:gallery.alt2" alt="Monumento al Corazón de San Roque González · Costanera de Encarnación" loading="lazy" style="height:240px;width:100%;object-fit:contain;object-position:center center;background:#eef0f3;display:block;">
+              <div class="gallery-links d-flex align-items-center justify-content-center">
+                <a href="historia-monumentos.html#san-roque" class="details-link" data-i18n-attr="title:gallery.link2" title="Historia del monumento"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div>
+            <p style="font-size:.82rem;font-family:var(--label-font);color:var(--heading-color);opacity:.72;margin:.5rem 0 0;padding:0 4px;" data-i18n="gallery.cap2">Monumento al Corazón de San Roque González · 1999</p>
+          </div>
+
+          <!-- 3 Kurupa'y -->
+          <div class="col-lg-4 col-md-6">
+            <div class="gallery-item h-100" style="position:relative;border-radius:6px;overflow:hidden;">
+              <img src="assets/img/kurupay.jpg" data-i18n-attr="alt:gallery.alt3" alt="El Kurupa'y · árbol bicentenario, Monumento Natural de Encarnación" loading="lazy" style="height:240px;width:100%;object-fit:cover;object-position:center center;display:block;">
+              <div class="gallery-links d-flex align-items-center justify-content-center">
+                <a href="historia-monumentos.html#kurupay" class="details-link" data-i18n-attr="title:gallery.link3" title="Historia del Kurupa'y"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div>
+            <p style="font-size:.82rem;font-family:var(--label-font);color:var(--heading-color);opacity:.72;margin:.5rem 0 0;padding:0 4px;" data-i18n="gallery.cap3">El Kurupa'y · Monumento Natural · +220 años</p>
+          </div>
+
+          <!-- 4 Monolito -->
+          <div class="col-lg-4 col-md-6">
+            <div class="gallery-item h-100" style="position:relative;border-radius:6px;overflow:hidden;">
+              <img src="assets/img/Monolito.jpg" data-i18n-attr="alt:gallery.alt4" alt="Monolito de la Unión y Hermandad · Plaza de Armas de Encarnación" loading="lazy" style="height:240px;width:100%;object-fit:cover;object-position:center center;display:block;">
+              <div class="gallery-links d-flex align-items-center justify-content-center">
+                <a href="historia-monumentos.html#monolito-hermandad" class="details-link" data-i18n-attr="title:gallery.link4" title="Historia del Monolito"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div>
+            <p style="font-size:.82rem;font-family:var(--label-font);color:var(--heading-color);opacity:.72;margin:.5rem 0 0;padding:0 4px;" data-i18n="gallery.cap4">Monolito de la Unión y Hermandad · 1929</p>
+          </div>
+
+          <!-- 5 Comunidad sirio-libanesa -->
+          <div class="col-lg-4 col-md-6">
+            <div class="gallery-item h-100" style="position:relative;border-radius:6px;overflow:hidden;">
+              <img src="assets/img/sirio-libanes.jpeg" data-i18n-attr="alt:gallery.alt5" alt="Monumento a la comunidad sirio-libanesa · arco árabe y cedro del Líbano, Plaza de Armas de Encarnación" loading="lazy" style="height:240px;width:100%;object-fit:cover;object-position:center center;display:block;">
+              <div class="gallery-links d-flex align-items-center justify-content-center">
+                <a href="historia-monumentos.html#sirio-libanesa" class="details-link" data-i18n-attr="title:gallery.link5" title="Historia del monumento a la comunidad sirio-libanesa"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div>
+            <p style="font-size:.82rem;font-family:var(--label-font);color:var(--heading-color);opacity:.72;margin:.5rem 0 0;padding:0 4px;" data-i18n="gallery.cap5">Monumento a la comunidad sirio-libanesa · Plaza de Armas</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CTA historia en detalle -->
+      <div class="container mt-5" data-aos="fade-up">
+        <div style="background:var(--surface-color);border-radius:10px;padding:2.5rem 2rem;border:1px solid rgba(200,130,14,0.20);text-align:center;">
+          <h3 style="font-family:var(--heading-font);color:var(--heading-color);margin-bottom:10px;" data-i18n="gallery.calloutTitle">¿Quiere conocer la historia detrás de cada monumento?</h3>
+          <p style="opacity:.8;margin-bottom:1.5rem;font-size:.95rem;" data-i18n="gallery.calloutText">La página de patrimonio histórico incluye fichas, citas históricas y datos detallados de cada uno de los monumentos emblemáticos de Encarnación.</p>
+          <a href="historia-monumentos.html" class="btn-gold" data-i18n="gallery.calloutBtn">Ver historia en detalle</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <strong class="px-1 sitename" data-i18n="brand.name">Patrimonio de Encarnación</strong> · <span data-i18n="footer.rights">Todos los derechos reservados</span></p>
+      </div>
+      <div class="credits" data-i18n="footer.credits">Proyecto académico · Grupo 4 · UNAE · Patrimonio de Encarnación</div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" data-i18n-attr="aria-label:misc.backToTop" aria-label="Volver al inicio de la página"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+  <div id="preloader"><div class="line"></div><span class="preloader-place">Encarnación · Itapúa · Paraguay</span></div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

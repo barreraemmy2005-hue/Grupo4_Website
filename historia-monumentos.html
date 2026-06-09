@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title data-i18n="hist.title">Patrimonio histórico · Encarnación · Itapúa</title>
+  <meta name="description" data-i18n-attr="content:hist.desc" content="Historia y datos del patrimonio histórico de Encarnación: Monumento al Corazón de San Roque, Plaza de Armas, Kurupa'y y Monolito de la Unión y Hermandad.">
+  <link href="assets/img/logo paraguay.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+<body class="gallery-single-page">
+
+  <!-- Enlace de salto para usuarios de teclado -->
+  <a href="#main-content" class="skip-nav" data-i18n="nav.skip">Saltar al contenido principal</a>
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <svg class="logo-mark" viewBox="0 0 40 46" role="img" data-i18n-attr="aria-label:nav.logoAria" aria-label="Monumento de Encarnación" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M20 3.5 23.6 11 16.4 11Z"/><path d="M16.4 11 23.6 11 25.6 33.5 14.4 33.5Z"/><rect x="12" y="33.5" width="16" height="3.4"/><rect x="9" y="36.9" width="22" height="3.8"/></g><g fill="#000" opacity=".15"><path d="M20 3.5 23.6 11 25.6 33.5 20 33.5Z"/><rect x="20" y="33.5" width="8" height="3.4"/><rect x="20" y="36.9" width="11" height="3.8"/></g><g fill="#000" opacity=".22"><rect x="17.2" y="24" width="5.6" height="1.5"/><rect x="17.6" y="27.2" width="4.8" height="1.5"/></g></svg>
+        <span class="sitename" data-i18n="brand.name">Patrimonio de Encarnación</span>
+      </a>
+
+      <!-- Selector de idioma · dropdown ES / EN (i18n) -->
+      <div class="lang-select" data-lang-select>
+        <button type="button" class="lang-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Cambiar idioma · Change language">
+          <span class="lang-flag flag-es" data-lang-flag aria-hidden="true"></span>
+          <span class="lang-code" data-lang-code>ES</span>
+          <i class="bi bi-chevron-down lang-caret" aria-hidden="true"></i>
+        </button>
+        <ul class="lang-options" role="menu" aria-label="Idioma · Language">
+          <li role="none">
+            <button type="button" class="lang-option is-active" role="menuitemradio" aria-checked="true" data-lang="es">
+              <span class="lang-flag flag-es" aria-hidden="true"></span>
+              <span class="lang-option-label">Español</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li role="none">
+            <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="en">
+              <span class="lang-flag flag-en" aria-hidden="true"></span>
+              <span class="lang-option-label">English</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li class="dropdown"><a href="historia-monumentos.html" class="active"><span data-i18n="nav.heritage">Patrimonio histórico</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="historia-monumentos.html" data-i18n="nav.history">Historia y monumentos</a></li>
+              <li><a href="la-plaza.html" data-i18n="nav.plaza">La Plaza de Armas</a></li>
+              <li><a href="monumentos.html" data-i18n="nav.gallery">Galería</a></li>
+            </ul>
+          </li>
+          <li><a href="espacios-recreativos.html" data-i18n="nav.recreation">Espacios recreativos</a></li>
+        </ul>
+        <!-- Botón de menú móvil accesible -->
+        <button class="mobile-nav-toggle d-xl-none" data-i18n-attr="aria-label:nav.menu" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="main-content">
+
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-7">
+              <h1 data-i18n="hist.h1">Patrimonio histórico de Encarnación</h1>
+              <p class="mb-0" data-i18n="hist.lead">Monumentos y espacios emblemáticos de la ciudad. Historia, datos y contexto de los principales hitos patrimoniales de la capital de Itapúa, Paraguay.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+            <li class="current" data-i18n="nav.heritage">Patrimonio histórico</li>
+          </ol>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Franja de índice patrimonial · espaciado y bordes gestionados por .nav-monumentos-wrap -->
+    <div class="container nav-monumentos-wrap">
+      <p class="nav-monumentos-overline" data-i18n="hist.recOver">Recorrido patrimonial</p>
+      <nav class="nav-monumentos" data-i18n-attr="aria-label:hist.recOver" aria-label="Recorrido patrimonial">
+        <a href="#san-roque" data-i18n="hist.recLink1">San Roque González</a>
+        <a href="#plaza-armas" data-i18n="hist.recLink2">Plaza de Armas</a>
+        <a href="#kurupay" data-i18n="hist.recLink3">El Kurupa'y</a>
+        <a href="#monolito-hermandad" data-i18n="hist.recLink4">Monolito de la Hermandad</a>
+        <a href="#sirio-libanesa" data-i18n="hist.recLink5">Comunidad sirio-libanesa</a>
+      </nav>
+    </div>
+
+    <!-- ══ MONUMENTO AL CORAZÓN DE SAN ROQUE ═════════════════════════════ -->
+    <section id="san-roque" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mon-section">
+              <h2><i class="bi bi-heart-fill me-2" style="color:var(--accent2-color);font-size:1.1rem;"></i><span data-i18n="hist.m1Title">Monumento al Corazón de San Roque González de Santa Cruz</span></h2>
+              <div class="mon-img">
+                <img src="assets/img/CORAZON DE jesus 3 leones.png" width="1474" height="832" data-i18n-attr="alt:hist.m1Alt" alt="Monumento al Corazón de San Roque González · Costanera de Encarnación al atardecer" loading="lazy">
+              </div>
+              <p class="img-caption" data-i18n="hist.m1Cap">Monumento al Corazón de San Roque González</p>
+              <p data-i18n="hist.m1p1">El Monumento al Corazón de San Roque es una significativa obra escultórica que rinde homenaje al fundador de la ciudad de Encarnación, San Roque González de Santa Cruz. Fue donada por el Club de Leones de Encarnación, bajo la presidencia del Sr. Roque Antonio Zarza, como parte de una iniciativa cívica y cultural. La obra fue inaugurada en diciembre de 1999 y desde entonces se ha consolidado como uno de los símbolos más representativos de la ciudad.</p>
+              <p data-i18n="hist.m1p2">Ubicado estratégicamente en el acceso principal desde el Puente Internacional San Roque González de Santa Cruz —que conecta Encarnación con la ciudad de Posadas, Argentina—, el monumento tiene una presencia destacada que da la bienvenida a los visitantes que ingresan al país por el sur.</p>
+              <p data-i18n="hist.m1p3">Representa un importante símbolo religioso, cultural e histórico para la ciudad, además de constituirse como uno de los principales puntos de referencia turística de Encarnación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PLAZA DE ARMAS DE ENCARNACIÓN ══════════════════════════════════ -->
+    <section id="plaza-armas" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mon-section">
+              <h2><i class="bi bi-geo-alt-fill me-2" style="color:var(--accent2-color);font-size:1.1rem;"></i><span data-i18n="hist.m2Title">Plaza de Armas de Encarnación</span></h2>
+              <div class="mon-img">
+                <img src="assets/img/plaza-hero2.jpg.webp" width="1024" height="682" data-i18n-attr="alt:hist.m2Alt" alt="Vista general de la Plaza de Armas de Encarnación, Paraguay" loading="lazy">
+              </div>
+              <p class="img-caption" data-i18n="hist.m2Cap">Plaza de Armas de Encarnación · inaugurada 25 de marzo de 1975</p>
+              <p data-i18n="hist.m2p1">La Plaza de Armas de Encarnación es el corazón cívico, cultural y natural de la capital del departamento de Itapúa, Paraguay. Inaugurada oficialmente el 25 de marzo de 1975, es uno de los espacios públicos más emblemáticos del sur del país.</p>
+              <p data-i18n="hist.m2p2">Nacida casi al mismo tiempo que la misión guaraní fundada por el sacerdote Roque González de Santa Cruz, la plaza ha sido testigo de la historia del Paraguay desde el período colonial. El cuartel militar comandado por Fulgencio Yegros estuvo asentado en este mismo predio, lo que le otorga una relevancia histórica singular.</p>
+              <p data-i18n="hist.m2p3">Su vegetación autóctona le da un carácter propio: lapachos, higueras, palmeras y el legendario Kurupa'y de más de 220 años —declarado Monumento Natural en 1980— convierten a la plaza en un refugio verde dentro del núcleo urbano de Encarnación.</p>
+
+              <div class="historia-bloque">
+                <h3 class="h4" data-i18n="hist.b1Title">El Jardín Japonés</h3>
+                <p data-i18n="hist.b1Text">Diseñado en 1975 por el paisajista Kihachi Kanazawa, por iniciativa del intendente Arq. José Marcial Caballero, y renovado décadas después por su hijo Huaro Kanazawa. Incluye un pórtico torii, casa del té (cha-reki), faroles japoneses, puente, estanques y cascadas. Es uno de los sectores más visitados de la plaza y refleja la presencia de la colectividad japonesa en el desarrollo de Encarnación.</p>
+              </div>
+
+              <div class="historia-bloque">
+                <h3 class="h4" data-i18n="hist.b2Title">Colectividades y memoriales inmigrantes</h3>
+                <p data-i18n="hist.b2Text">La Plaza de Armas es también un espejo de la historia migratoria de Encarnación. Alberga el Memorial Holodomor de la colectividad ucraniana, en memoria de las víctimas del genocidio por hambre de 1932–1933; el Memorial Libanés con un arco árabe y un cedro del Líbano; y contribuciones de las colectividades italiana y alemana. Estos memoriales convierten a la plaza en un espacio donde el patrimonio inmigrante de Encarnación se hace visible y permanente.</p>
+              </div>
+
+              <div class="historia-bloque">
+                <h3 class="h4" data-i18n="hist.b3Title">Figuras ilustres: Emiliano R. Fernández y la Madre paraguaya</h3>
+                <p data-i18n="hist.b3Text">La plaza rinde homenaje a Emiliano R. Fernández, el poeta popular más prolífico del Paraguay, cuya obra en guaraní y español celebra la identidad del pueblo paraguayo. También alberga el Monumento a la Madre, homenaje a la figura central de la familia encarnacena, y recuerda a Jorge Memmel y al padre José Kreusser, quienes brindaron asistencia vital a la ciudad tras el ciclón de 1926.</p>
+              </div>
+
+              <div class="historia-bloque">
+                <h3 class="h4" data-i18n="hist.b4Title">Valor cultural y cívico</h3>
+                <p data-i18n="hist.b4Text">La Plaza de Armas es escenario de actos cívicos, conmemoraciones religiosas, festividades culturales y el cotidiano paseo familiar de los encarnacenos. Su condición de espacio abierto, accesible y central la convierte en el lugar donde la historia y la vida cotidiana de Encarnación se encuentran y se renuevan permanentemente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ EL KURUPA'Y ════════════════════════════════════════════════════ -->
+    <section id="kurupay" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mon-section">
+              <h2><i class="bi bi-tree-fill me-2" style="color:var(--accent2-color);font-size:1.1rem;"></i><span data-i18n="hist.m3Title">El Kurupa'y · Monumento Natural</span></h2>
+              <div class="mon-img">
+                
+                <img src="assets/img/kurupay.jpg" width="1600" height="720" data-i18n-attr="alt:hist.m3Alt" alt="El Kurupa'y · árbol bicentenario declarado Monumento Natural, Plaza de Armas de Encarnación" loading="lazy">
+              </div>
+              <p class="img-caption" data-i18n="hist.m3Cap">El Kurupa'y · árbol bicentenario · Monumento Natural desde 1980</p>
+              <p data-i18n="hist.m3p1">El Kurupa'y es un árbol emblemático que lleva más de 220 años en la Plaza de Armas, siendo testigo silencioso de la historia del Paraguay. En junio de 1980, el Ministerio de Agricultura y Ganadería (MAG) lo declaró "Monumento Natural" mediante la Resolución N° 121, durante la Semana del Árbol (12–19 de junio), bajo la gestión del ministro Hernando Bertoni y el intendente José Marcial Caballero.</p>
+              <p data-i18n="hist.m3p2">Su antigüedad es tal que ya existía antes de la declaración de Independencia de Paraguay. El lugar fue habitado originalmente por una comunidad mbya guaraní, lo que añade una dimensión étnica y ancestral a su significado.</p>
+              <p data-i18n="hist.m3p3">En 2025 se presentó un proyecto para clonar el árbol y preservar su genética para generaciones futuras, reconociendo su valor como patrimonio natural vivo de Encarnación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MONOLITO DE LA UNIÓN Y HERMANDAD ══════════════════════════════ -->
+    <section id="monolito-hermandad" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mon-section">
+              <h2><i class="bi bi-columns me-2" style="color:var(--accent2-color);font-size:1.1rem;"></i><span data-i18n="hist.m4Title">Monolito de la Unión y Hermandad · solidaridad entre Posadas y Encarnación</span></h2>
+              <div class="mon-img">
+                <img src="assets/img/Monolito.jpg" width="1000" height="600" data-i18n-attr="alt:hist.m4Alt" alt="Monolito de la Unión y Hermandad · Plaza de Armas de Encarnación" loading="lazy">
+              </div>
+              <p class="img-caption" data-i18n="hist.m4Cap">Monolito de la Unión y Hermandad · Plaza de Armas, 1929</p>
+              <p data-i18n="hist.m4p1">El 20 de septiembre de 1926, un devastador tornado arrasó Encarnación, dejando cientos de víctimas y destruyendo gran parte de la infraestructura urbana. Ante la tragedia, la ciudad de Posadas —separada solo por el río Paraná— se movilizó rápidamente, organizando colectas y enviando auxilio a los miles de afectados.</p>
+              <p data-i18n="hist.m4p2">Como agradecimiento por ese apoyo, la Colectividad Paraguaya en Misiones donó un monolito de asperón que fue inaugurado solemnemente el 12 de octubre de 1929. El monolito se encuentra en el Parque República del Paraguay y es símbolo de que la hermandad entre los pueblos no conoce fronteras.</p>
+              <p data-i18n-html="hist.m4p3">En 2006, el Concejo Deliberante de Posadas instituyó el <strong style="color:var(--accent2-color);">26 de septiembre</strong> como el "Día de la Confraternidad y de la Solidaridad entre Posadas y Encarnación", fecha que recuerda anualmente el vínculo fraternal entre ambas ciudades.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MONUMENTO A LA COMUNIDAD SIRIO-LIBANESA ════════════════════════ -->
+    <section id="sirio-libanesa" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mon-section">
+              <h2><i class="bi bi-bank me-2" style="color:var(--accent2-color);font-size:1.1rem;"></i><span data-i18n="hist.m5Title">Monumento a la comunidad sirio-libanesa</span></h2>
+              <div class="mon-img">
+                <img src="assets/img/sirio-libanes.jpeg" width="1000" height="563" data-i18n-attr="alt:hist.m5Alt" alt="Monumento a la comunidad sirio-libanesa · arco árabe y cedro del Líbano, Plaza de Armas de Encarnación" loading="lazy">
+              </div>
+              <p class="img-caption" data-i18n="hist.m5Cap">Monumento a la comunidad sirio-libanesa · Plaza de Armas de Encarnación</p>
+              <p data-i18n="hist.m5p1">La comunidad sirio-libanesa de Encarnación inauguró este monumento en la Plaza de Armas como homenaje a los primeros inmigrantes llegados a la ciudad a finales del siglo XIX. La obra, construida por la Sociedad Líbano-Siria de Socorros Mutuos, representa el legado cultural, social y económico que estas familias dejaron en la región.</p>
+              <p data-i18n="hist.m5p2">El memorial está compuesto por un arco inspirado en la arquitectura árabe y un cedro del Líbano —árbol nacional de ese país— traído especialmente para acompañar la obra. El cedro simboliza la identidad, la prosperidad y la conexión con las raíces de los inmigrantes.</p>
+              <p data-i18n="hist.m5p3">En su inauguración participaron autoridades locales, descendientes de inmigrantes y miembros de la colectividad, quienes destacaron la importancia de preservar la memoria histórica y reconocer el aporte de la comunidad sirio-libanesa al desarrollo comercial y cultural de Encarnación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ BIBLIOGRAFÍA · las citas se mantienen en su idioma original (convención académica) ══ -->
+    <section id="sources" class="section">
+      <div class="container" data-aos="fade-up">
+        <p style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;opacity:.5;margin-bottom:.75rem;" data-i18n="hist.refOver">Referencias académicas</p>
+        <details class="bib-details">
+          <summary>
+            <span data-i18n="hist.bibSummary">Bibliografía consultada</span>
+            <i class="bi bi-chevron-down bib-chevron"></i>
+          </summary>
+          <div class="bib-body">
+            <p style="font-size:.88rem;opacity:.75;line-height:1.7;margin-bottom:1.5rem;" data-i18n="hist.bibIntro">Las siguientes fuentes fueron consultadas para la elaboración de este sitio web académico. Se recomienda verificar la vigencia de los enlaces al momento de la consulta.</p>
+            <div class="row g-4">
+              <div class="col-lg-8">
+
+                <div class="source-item">
+                  <span class="s-num">[1]</span>
+                  <span>Visit Paraguay. <em>"Monumento al Corazón de San Roque González de Santa Cruz."</em> Disponible en: <a href="https://visitparaguay.travel/places/monumento-al-corazon-de-san-roque-encarnacion" target="_blank" rel="noopener">visitparaguay.travel</a></span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[2]</span>
+                  <span>Ministerio de Agricultura y Ganadería (MAG). <em>Resolución N° 121.</em> Declaración del Kurupa'y de la Plaza de Armas como "Monumento Natural". Asunción, junio de 1980.</span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[3]</span>
+                  <span>Concejo Deliberante de la ciudad de Posadas (Argentina). <em>Ordenanza sobre el Día de la Confraternidad y de la Solidaridad entre Posadas y Encarnación.</em> Aprobada en 2006. Fecha: 26 de septiembre.</span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[4]</span>
+                  <span>Municipalidad de Encarnación. <em>"Ludoteca Kunu'u."</em> Disponible en: <a href="https://encarnacion.gov.py" target="_blank" rel="noopener">encarnacion.gov.py</a> [Publicado en abril de 2022.]</span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[5]</span>
+                  <span>Ministerio de la Niñez y la Adolescencia (MINNA) / UNICEF Paraguay. <em>Estrategia Nacional de Atención Integral a la Primera Infancia (ENAIPI).</em> Asunción: MINNA, 2022.</span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[6]</span>
+                  <span>Municipalidad de Encarnación · Dirección de Salud Municipal. <em>Información sobre el Parque de la Salud.</em> 15° aniversario celebrado en 2024. Barrio Ciudad Nueva, Encarnación.</span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[7]</span>
+                  <span>ABC Color. <em>"Proyecto para clonar el árbol bicentenario de la Plaza de Armas de Encarnación."</em> Publicado en 2025. Disponible en: <a href="https://www.abc.com.py" target="_blank" rel="noopener">abc.com.py</a></span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[8]</span>
+                  <span>Anguacurari (sitio de noticias). <em>Imágenes de la Plaza de Armas de Encarnación.</em> Publicado en marzo de 2025. Disponible en: <a href="https://anguacurari.com.ar" target="_blank" rel="noopener">anguacurari.com.ar</a></span>
+                </div>
+
+                <div class="source-item">
+                  <span class="s-num">[9]</span>
+                  <span>Archivo Municipal de Encarnación. <em>Documentación en proceso de consulta:</em> fecha de inauguración del Monumento a la Madre, registros de instalación de los memoriales ucraniano y libanés, y documentación del proyecto original del Jardín Japonés (1975).</span>
+                </div>
+
+              </div>
+              <div class="col-lg-4">
+                <div class="callout-card">
+                  <h3 data-i18n="hist.notaTitle">Nota metodológica</h3>
+                  <p style="font-size:.88rem;opacity:.82;line-height:1.7;margin-bottom:1rem;" data-i18n="hist.notaP1">Este sitio web es un proyecto académico elaborado en el marco de la Universidad Autónoma de Encarnación (UNAE). Los datos presentados provienen de fuentes secundarias verificadas, prensa local, registros municipales y documentación oficial.</p>
+                  <p style="font-size:.88rem;opacity:.82;line-height:1.7;margin-bottom:0;" data-i18n="hist.notaP2">Algunas informaciones requieren verificación documental adicional con fuentes primarias antes de ser consideradas definitivas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ══ ACCIONES FINALES ════════════════════════════════════════════════ -->
+    <section class="section monument-actions-section">
+      <div class="container" data-aos="fade-up">
+        <div class="monument-actions">
+          <a href="monumentos.html" class="btn-gold" data-i18n="hist.backGallery">← Volver a la galería</a>
+          <a href="espacios-recreativos.html" class="btn-outline-amber" data-i18n="hist.viewRec">Ver espacios recreativos</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <strong class="px-1 sitename" data-i18n="brand.name">Patrimonio de Encarnación</strong> · <span data-i18n="footer.rights">Todos los derechos reservados</span></p>
+      </div>
+      <div class="credits" data-i18n="footer.credits">Proyecto académico · Grupo 4 · UNAE · Patrimonio de Encarnación</div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" data-i18n-attr="aria-label:misc.backToTop" aria-label="Volver al inicio de la página"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+  <div id="preloader"><div class="line"></div></div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+  (function(){
+    var pref = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (pref && pref.matches) return;
+    if (!window.IntersectionObserver) return;
+    document.body.classList.add('js-mon-animate');
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('mon-reveal'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.06 });
+    document.querySelectorAll('.mon-section').forEach(function(el){ obs.observe(el); });
+  })();
+  </script>
+  <script>
+  /* Seguimiento de sección activa en la navegación interna · resalta el monumento visible */
+  (function(){
+    if (!window.IntersectionObserver) return;
+    var sections = document.querySelectorAll('#san-roque, #plaza-armas, #kurupay, #monolito-hermandad, #sirio-libanesa');
+    var navLinks = document.querySelectorAll('.nav-monumentos a');
+    if (!sections.length || !navLinks.length) return;
+    var sectionObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function(a) { a.classList.remove('activo'); });
+        var link = document.querySelector('.nav-monumentos a[href="#' + entry.target.id + '"]');
+        if (link) link.classList.add('activo');
+      });
+    }, { rootMargin: '-15% 0px -75% 0px', threshold: 0 });
+    sections.forEach(function(s) { sectionObserver.observe(s); });
+  })();
+  </script>
+</body>
+</html>

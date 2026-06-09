@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title data-i18n="meta.homeTitle">Patrimonio de Encarnación · Itapúa, Paraguay</title>
+  <meta name="description" data-i18n-attr="content:meta.homeDesc" content="Sitio web académico sobre el patrimonio histórico y los espacios públicos de Encarnación, Paraguay: monumentos, Plaza de Armas, Kurupa'y y espacios recreativos.">
+  <link href="assets/img/logo paraguay.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+<body class="index-page">
+
+  <!-- Enlace de salto para usuarios de teclado · visible solo al recibir foco -->
+  <a href="#main-content" class="skip-nav" data-i18n="nav.skip">Saltar al contenido principal</a>
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <svg class="logo-mark" viewBox="0 0 40 46" role="img" data-i18n-attr="aria-label:nav.logoAria" aria-label="Monumento de Encarnación" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M20 3.5 23.6 11 16.4 11Z"/><path d="M16.4 11 23.6 11 25.6 33.5 14.4 33.5Z"/><rect x="12" y="33.5" width="16" height="3.4"/><rect x="9" y="36.9" width="22" height="3.8"/></g><g fill="#000" opacity=".15"><path d="M20 3.5 23.6 11 25.6 33.5 20 33.5Z"/><rect x="20" y="33.5" width="8" height="3.4"/><rect x="20" y="36.9" width="11" height="3.8"/></g><g fill="#000" opacity=".22"><rect x="17.2" y="24" width="5.6" height="1.5"/><rect x="17.6" y="27.2" width="4.8" height="1.5"/></g></svg>
+        <span class="sitename" data-i18n="brand.name">Patrimonio de Encarnación</span>
+      </a>
+
+      <!-- Selector de idioma · dropdown ES / EN (i18n) -->
+      <div class="lang-select" data-lang-select>
+        <button type="button" class="lang-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Cambiar idioma · Change language">
+          <span class="lang-flag flag-es" data-lang-flag aria-hidden="true"></span>
+          <span class="lang-code" data-lang-code>ES</span>
+          <i class="bi bi-chevron-down lang-caret" aria-hidden="true"></i>
+        </button>
+        <ul class="lang-options" role="menu" aria-label="Idioma · Language">
+          <li role="none">
+            <button type="button" class="lang-option is-active" role="menuitemradio" aria-checked="true" data-lang="es">
+              <span class="lang-flag flag-es" aria-hidden="true"></span>
+              <span class="lang-option-label">Español</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li role="none">
+            <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="en">
+              <span class="lang-flag flag-en" aria-hidden="true"></span>
+              <span class="lang-option-label">English</span>
+              <i class="bi bi-check2 lang-check" aria-hidden="true"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active" data-i18n="nav.home">Inicio</a></li>
+          <li class="dropdown"><a href="historia-monumentos.html"><span data-i18n="nav.heritage">Patrimonio histórico</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="historia-monumentos.html" data-i18n="nav.history">Historia y monumentos</a></li>
+              <li><a href="la-plaza.html" data-i18n="nav.plaza">La Plaza de Armas</a></li>
+              <li><a href="monumentos.html" data-i18n="nav.gallery">Galería</a></li>
+            </ul>
+          </li>
+          <li><a href="espacios-recreativos.html" data-i18n="nav.recreation">Espacios recreativos</a></li>
+        </ul>
+        <!-- Botón de menú móvil accesible: role button, aria-label y aria-expanded -->
+        <button class="mobile-nav-toggle d-xl-none" data-i18n-attr="aria-label:nav.menu" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="main-content">
+
+    <!-- ══ HERO · carrusel de imágenes con fundido suave ═══════════════════ -->
+    <section id="hero" class="hero section" style="padding:0;">
+
+      <!-- Línea dorada superior · barre de izquierda a derecha al cargar -->
+      <div class="hero-gold-bar" style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent 0%,#c8820e 30%,#c8820e 70%,transparent 100%);z-index:5;opacity:.7;"></div>
+
+      <!-- Carrusel Bootstrap con fundido · reemplaza el hero-bg estático -->
+      <div id="heroCarousel" class="carousel carousel-fade slide" data-bs-ride="carousel" data-bs-interval="5500" style="position:absolute;inset:0;z-index:0;overflow:hidden;">
+        <div class="carousel-inner" style="height:100%;">
+
+          <div class="carousel-item active" style="height:100%;">
+            <img src="assets/img/plaza-hero.jpg.webp" class="d-block" data-i18n-attr="alt:hero.slide1Alt" alt="Plaza de Armas de Encarnación · obelisco, palmeras y cielo paraguayo" loading="eager" style="width:100%;height:100%;object-fit:cover;object-position:center center;">
+          </div>
+
+          <div class="carousel-item" style="height:100%;">
+            <img src="assets/img/CORAZON DE jesus 3 leones.png" class="d-block" data-i18n-attr="alt:hero.slide2Alt" alt="Monumento al Corazón de San Roque González · Costanera de Encarnación al atardecer" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;">
+          </div>
+
+          <div class="carousel-item" style="height:100%;">
+            <img src="assets/img/kurupay.jpg" class="d-block" data-i18n-attr="alt:hero.slide3Alt" alt="El Kurupa'y · árbol bicentenario declarado Monumento Natural, Plaza de Armas de Encarnación" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center center;">
+          </div>
+
+          <div class="carousel-item" style="height:100%;">
+            <img src="assets/img/Monolito.jpg" class="d-block" data-i18n-attr="alt:hero.slide4Alt" alt="Monolito de la Unión y Hermandad · Plaza de Armas de Encarnación" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center center;">
+          </div>
+
+          <div class="carousel-item" style="height:100%;">
+            <img src="assets/img/sirio-libanes.jpeg" class="d-block" data-i18n-attr="alt:hero.slide5Alt" alt="Monumento a la comunidad sirio-libanesa · arco árabe y cedro del Líbano, Plaza de Armas de Encarnación" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center center;">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Overlay de profundidad · igual al hero-overlay original -->
+      <div class="hero-overlay" style="z-index:1;"></div>
+
+      <!-- Contenido del hero · entrada orquestada por CSS, sin AOS (ya está sobre el pliegue) -->
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9 text-center">
+            <h1 data-i18n="hero.title">Patrimonio y espacios públicos de Encarnación</h1>
+            <p data-i18n-html="hero.subtitle">Monumentos, memoria urbana y espacios de recreación<br>en la capital del departamento de Itapúa.</p>
+            <div class="btn-wrap" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+              <a href="historia-monumentos.html" class="btn-get-started" data-i18n="hero.ctaPrimary">Explorar patrimonio</a>
+              <a href="espacios-recreativos.html" class="btn-secondary-cta" data-i18n="hero.ctaSecondary">Ver espacios recreativos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" style="z-index:3;">
+        <i class="bi bi-chevron-double-down"></i>
+        <span class="scroll-hint" data-i18n="hero.scroll">Descubra la historia</span>
+      </div>
+
+    </section>
+
+    <!-- ══ ESTADÍSTICAS ═══════════════════════════════════════════════════ -->
+    <section style="padding:0;">
+      <div class="container-fluid px-0" data-aos="fade-up">
+        <div class="stat-grid">
+          <div class="stat-box"><span class="num" data-count="1975">1975</span><span class="lbl" data-i18n="stats.plaza">Inauguración Plaza de Armas</span></div>
+          <div class="stat-box"><span class="num" data-count="220" data-prefix="+">+220</span><span class="lbl" data-i18n="stats.kurupay">Años del Kurupa'y</span></div>
+          <div class="stat-box"><span class="num" data-count="4">4</span><span class="lbl" data-i18n="stats.hitos">Hitos patrimoniales</span></div>
+          <div class="stat-box"><span class="num" data-count="5" data-suffix="+">5+</span><span class="lbl" data-i18n="stats.espacios">Espacios recreativos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PATRIMONIO DE ENCARNACIÓN ══════════════════════════════════════ -->
+    <section class="section">
+      <div class="container" data-aos="fade-up">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="sh">
+              <span class="over" data-i18n="intro.over">Historia y patrimonio</span>
+              <h2 data-i18n="intro.title">Una ciudad de historia y patrimonio</h2>
+              <div class="gold-divider left"></div>
+            </div>
+            <p class="drop-cap" style="font-size:.97rem;line-height:1.85;opacity:.85;margin-bottom:1.25rem;" data-i18n="intro.p1">Encarnación, capital del departamento de Itapúa, es una ciudad forjada entre la historia guaraní, la inmigración europea y la modernidad del Río Paraná. Sus monumentos, su Plaza de Armas y sus espacios públicos narran capítulos esenciales de la identidad paraguaya que van desde el período colonial hasta la actualidad.</p>
+            <p style="font-size:.97rem;line-height:1.85;opacity:.85;margin-bottom:2rem;" data-i18n="intro.p2">El Kurupa'y bicentenario, el Monolito de la Hermandad con Argentina, el Monumento al fundador San Roque González de Santa Cruz, el Monumento a la comunidad sirio-libanesa y la Plaza de Armas misma son hitos que convierten al centro histórico de la ciudad en un recorrido por la memoria colectiva de sus habitantes.</p>
+            <div class="col-strip">
+              <span class="col-tag"><i class="bi bi-tree-fill me-1"></i><span data-i18n="intro.tag1">Kurupa'y · Monumento Natural</span></span>
+              <span class="col-tag"><i class="bi bi-heart-fill me-1"></i><span data-i18n="intro.tag2">San Roque González</span></span>
+              <span class="col-tag"><i class="bi bi-columns me-1"></i><span data-i18n="intro.tag3">Monolito de la Hermandad</span></span>
+              <span class="col-tag"><i class="bi bi-bank me-1"></i><span data-i18n="intro.tag4">Comunidad sirio-libanesa</span></span>
+              <span class="col-tag"><i class="bi bi-geo-fill me-1"></i><span data-i18n="intro.tag5">Plaza de Armas · 1975</span></span>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <!-- Síntesis editorial del patrimonio · voz narrativa, no tabla de datos -->
+            <figure class="patrimonio-quote">
+              <span class="pq-eyebrow" data-i18n="quote.eyebrow">Patrimonio vivo de Encarnación</span>
+              <blockquote class="pq-text" data-i18n="quote.text">La identidad de Encarnación no se encuentra en un solo monumento, sino en la convivencia entre la memoria guaraní, la inmigración, los espacios públicos y la vida cotidiana de sus habitantes.</blockquote>
+            </figure>
+
+    </section>
+
+    <!-- ══ LÍNEA DEL TIEMPO ═══════════════════════════════════════════════ -->
+    <section class="section light-background">
+      <div class="container" data-aos="fade-up">
+        <div class="sh centered mb-5">
+          <span class="over" data-i18n="time.over">Cronología</span>
+          <h2 data-i18n="time.title">Historia en fechas clave</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">~1800</span>
+              <h3 class="h5" data-i18n="time.t1Title">El Kurupa'y ya existía</h3>
+              <p data-i18n="time.t1Text">El árbol emblemático de la Plaza de Armas tiene más de 220 años. Ya existía antes de la Independencia del Paraguay. El predio fue habitado originalmente por una comunidad mbya guaraní.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">1926</span>
+              <h3 class="h5" data-i18n="time.t2Title">El tornado de Encarnación</h3>
+              <p data-i18n="time.t2Text">El 20 de septiembre un devastador tornado arrasó la ciudad. Posadas, Argentina, se movilizó para enviar ayuda humanitaria a los miles de afectados.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">1929</span>
+              <h3 class="h5" data-i18n="time.t3Title">Monolito de la Hermandad</h3>
+              <p data-i18n="time.t3Text">El 12 de octubre se inauguró el Monolito de la Unión y Hermandad, donado por la Colectividad Paraguaya en Misiones como gratitud por el apoyo argentino tras el tornado.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">1975</span>
+              <h3 class="h5" data-i18n="time.t4Title">Inauguración oficial de la Plaza</h3>
+              <p data-i18n="time.t4Text">El 25 de marzo se inauguró oficialmente la Plaza de Armas. En ese mismo año se construyó el Jardín Japonés, diseñado por Kihachi Kanazawa.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">1980</span>
+              <h3 class="h5" data-i18n="time.t5Title">Kurupa'y: Monumento Natural</h3>
+              <p data-i18n="time.t5Text">El Ministerio de Agricultura y Ganadería declaró al Kurupa'y "Monumento Natural" mediante la Resolución N° 121, durante la Semana del Árbol (12–19 de junio).</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">1999</span>
+              <h3 class="h5" data-i18n="time.t6Title">Monumento al Corazón de San Roque</h3>
+              <p data-i18n="time.t6Text">En diciembre fue inaugurado el monumento al fundador de Encarnación, donado por el Club de Leones bajo la presidencia del Sr. Roque Antonio Zarza.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">2006</span>
+              <h3 class="h5" data-i18n="time.t7Title">Día de la Confraternidad</h3>
+              <p data-i18n="time.t7Text">El Concejo Deliberante de Posadas instituyó el 26 de septiembre como el "Día de la Confraternidad y de la Solidaridad entre Posadas y Encarnación".</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">2025</span>
+              <h3 class="h5" data-i18n="time.t8Title">Proyecto de clonación del Kurupa'y</h3>
+              <p data-i18n="time.t8Text">Se presentó un proyecto para clonar genéticamente el árbol bicentenario y preservar su material genético para las generaciones futuras.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MONUMENTOS Y ESPACIOS EMBLEMÁTICOS ════════════════════════════ -->
+    <section class="section">
+      <div class="container" data-aos="fade-up">
+        <div class="sh">
+          <span class="over" data-i18n="mon.over">Patrimonio histórico</span>
+          <h2 data-i18n="mon.title">Monumentos y espacios emblemáticos de la ciudad</h2>
+          <div class="gold-divider left"></div>
+          <p class="sub mt-3" data-i18n="mon.sub">Recorrido por la memoria urbana de Encarnación: los principales hitos del patrimonio histórico de la capital de Itapúa.</p>
+        </div>
+        <!-- Friso editorial · 5 monumentos en una línea, igual jerarquía -->
+        <div class="mon-friso" data-aos="fade-up">
+          <a href="historia-monumentos.html#san-roque" class="friso-item">
+            <span class="friso-img"><img src="assets/img/CORAZON DE jesus 3 leones.png" data-i18n-attr="alt:mon.alt1" alt="Monumento al Corazón de San Roque González · Costanera de Encarnación" loading="lazy"><span class="friso-year">1999</span></span>
+            <span class="friso-name" data-i18n="mon.name1">Corazón de San Roque González</span>
+          </a>
+          <a href="la-plaza.html" class="friso-item">
+            <span class="friso-img"><img src="assets/img/plaza-hero2.jpg.webp" data-i18n-attr="alt:mon.alt2" alt="Plaza de Armas de Encarnación · vista general" loading="lazy"><span class="friso-year">1975</span></span>
+            <span class="friso-name" data-i18n="mon.name2">Plaza de Armas de Encarnación</span>
+          </a>
+          <a href="historia-monumentos.html#kurupay" class="friso-item">
+            <span class="friso-img"><img src="assets/img/kurupay.jpg" data-i18n-attr="alt:mon.alt3" alt="El Kurupa'y · árbol bicentenario declarado Monumento Natural, Plaza de Armas de Encarnación" loading="lazy"><span class="friso-year" data-i18n="mon.year3">+220 años</span></span>
+            <span class="friso-name" data-i18n="mon.name3">El Kurupa'y · Monumento Natural</span>
+          </a>
+          <a href="historia-monumentos.html#monolito-hermandad" class="friso-item">
+            <span class="friso-img"><img src="assets/img/Monolito.jpg" data-i18n-attr="alt:mon.alt4" alt="Monolito de la Unión y Hermandad · Plaza de Armas de Encarnación" loading="lazy"><span class="friso-year">1929</span></span>
+            <span class="friso-name" data-i18n="mon.name4">Monolito de la Hermandad</span>
+          </a>
+          <a href="historia-monumentos.html#sirio-libanesa" class="friso-item">
+            <span class="friso-img"><img src="assets/img/sirio-libanes.jpeg" data-i18n-attr="alt:mon.alt5" alt="Monumento a la comunidad sirio-libanesa · Plaza de Armas de Encarnación" loading="lazy"><span class="friso-year" data-i18n="mon.year5">Memorial</span></span>
+            <span class="friso-name" data-i18n="mon.name5">Comunidad sirio-libanesa</span>
+          </a>
+        </div>
+        <div class="text-center mt-5">
+          <a href="historia-monumentos.html" class="btn-gold" data-i18n="mon.ctaFull">Ver historia completa del patrimonio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ESPACIOS RECREATIVOS (preview) ════════════════════════════════ -->
+    <section class="section light-background">
+      <div class="container" data-aos="fade-up">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="sh">
+              <span class="over" data-i18n="rec.over">Vida urbana y recreación</span>
+              <h2 data-i18n="rec.title">Espacios Recreativos de Encarnación</h2>
+              <div class="gold-divider left"></div>
+            </div>
+            <p style="font-size:.95rem;line-height:1.85;opacity:.85;margin-bottom:1.5rem;" data-i18n="rec.p1">Más allá de sus monumentos históricos, Encarnación ha desarrollado una red de espacios públicos que reflejan su vocación de ciudad para sus habitantes. La Costanera, la Ludoteca Kunu'u y el Parque de la Salud son parte de esa identidad urbana.</p>
+            <!-- Lista editorial de espacios · guía cultural, no cuadrícula de tarjetas SaaS -->
+            <ul class="rec-guide">
+              <li class="rec-entry">
+                <span class="rec-accent"></span>
+                <span class="rec-name" data-i18n="rec.name1">Costanera</span>
+                <span class="rec-meta" data-i18n="rec.meta1">8,7 km · desde 2011</span>
+              </li>
+              <li class="rec-entry">
+                <span class="rec-accent"></span>
+                <span class="rec-name" data-i18n="rec.name2">Ludoteca Kunu'u</span>
+                <span class="rec-meta" data-i18n="rec.meta2">Primera infancia · 0–5 años</span>
+              </li>
+              <li class="rec-entry">
+                <span class="rec-accent"></span>
+                <span class="rec-name" data-i18n="rec.name3">Parque de la Salud</span>
+                <span class="rec-meta" data-i18n="rec.meta3">7 ha · 15 servicios</span>
+              </li>
+              <li class="rec-entry">
+                <span class="rec-accent"></span>
+                <span class="rec-name" data-i18n="rec.name4">Parques Barriales</span>
+                <span class="rec-meta" data-i18n="rec.meta4">6 nuevos parques</span>
+              </li>
+            </ul>
+            <div class="mt-4">
+              <a href="espacios-recreativos.html" class="btn-gold" data-i18n="rec.cta">Ver espacios recreativos</a>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+            <div style="position:relative;height:400px;border-radius:10px;overflow:hidden;box-shadow:0 8px 32px rgba(26,74,128,0.18);">
+              <img src="assets/img/costanera.jpg" data-i18n-attr="alt:rec.imgAlt" alt="Costanera de Encarnación · avenida iluminada junto al Río Paraná" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center center;display:block;">
+              <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,0.68) 0%,transparent 100%);padding:1.4rem 1.5rem;">
+                <strong style="font-family:var(--heading-font);font-size:1.15rem;color:#fff;display:block;margin-bottom:4px;" data-i18n="rec.imgCaption">Costanera de Encarnación</strong>
+                <small style="color:rgba(255,255,255,0.72);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;" data-i18n="rec.imgSub">Río Paraná · 8,7 km</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CTA FINAL ══════════════════════════════════════════════════════ -->
+    <section class="cta-section">
+      <div class="container" data-aos="fade-up">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <span class="over" data-i18n="cta.over">Proyecto académico</span>
+            <h2 data-i18n-html="cta.title">Recorra la memoria urbana<br>de Encarnación</h2>
+            <p data-i18n="cta.text">Explore cada monumento, su origen y su contexto histórico. Descubra también los espacios recreativos que hacen de Encarnación una ciudad para sus habitantes.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end text-center">
+            <a href="historia-monumentos.html" class="btn-gold" data-i18n="cta.btn">Explorar patrimonio histórico</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <strong class="px-1 sitename" data-i18n="brand.name">Patrimonio de Encarnación</strong> · <span data-i18n="footer.rights">Todos los derechos reservados</span></p>
+      </div>
+      <div class="credits" data-i18n="footer.credits">Proyecto académico · Grupo 4 · UNAE · Patrimonio de Encarnación</div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" data-i18n-attr="aria-label:misc.backToTop" aria-label="Volver al inicio de la página"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+  <div id="preloader"><div class="line"></div><span class="preloader-place">Encarnación · Itapúa · Paraguay</span></div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+  /* Pausa el carrusel si el usuario prefiere movimiento reducido · sin controles visibles */
+  (function(){
+    document.addEventListener('DOMContentLoaded', function(){
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var el = document.getElementById('heroCarousel');
+      if (el) bootstrap.Carousel.getOrCreateInstance(el).pause();
+    });
+  })();
+  </script>
+
+ </body>
+</html>
